@@ -1,0 +1,57 @@
+# Visual Studio / Rider / VS Code
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+out/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+**/packages/
+
+# ASP.NET Core / .NET
+*.db
+*.db-shm
+*.db-wal
+*.log
+appsettings.json
+appsettings.Development.json
+appsettings.Secret.json
+secrets.json
+*.vsix
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# DotNet Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.dotCover
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.testsettings
+*.vsmdi
+*.runsettings
+
+# ASP.NET Core publish folder
+publish/
